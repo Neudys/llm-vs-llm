@@ -1,0 +1,8 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/llama-turn/route": "/api/llama-turn",
+  "/api/openai-turn/route": "/api/openai-turn",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/"
+}

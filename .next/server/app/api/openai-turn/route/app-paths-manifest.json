@@ -1,0 +1,3 @@
+{
+  "/api/openai-turn/route": "app/api/openai-turn/route.js"
+}

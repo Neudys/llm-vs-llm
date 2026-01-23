@@ -1,6 +1,6 @@
 # LLM vs LLM Arena
 
-Vercel URL: `<ADD_YOUR_VERCEL_URL_HERE>`
+Vercel URL: `https://llm-vs-llm.vercel.app`
 
 ## Run locally
 
